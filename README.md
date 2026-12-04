@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Mohsen 👋 | سلام، من محسن هستم
 
-<!--
-**Nightsecret007/Nightsecret007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div dir="rtl">
 
-Here are some ideas to get you started:
+## 👨‍💻 درباره من
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+علاقه‌مند به فناوری، زیرساخت IT، شبکه و مدیریت داده.
+تمرکز من بر ترکیب فناوری، داده‌های ساختاریافته و حل مسائل واقعی است.
+
+</div>
+
+## 🔍 Areas of Interest | حوزه‌های فعالیت
+
+- **IT Infrastructure:** System Administration, Windows, Linux
+- **Networking:** TCP/IP, Network Troubleshooting, Network Infrastructure
+- **Databases & Data:** SQLite, Database Design, Structured Data
+- **AI & RAG:** AI Researcher,
+- **Virtualization:** Hyper-V, Virtual Machines
+
+## 🛠️ Technologies & Tools | فناوری‌ها و ابزارها
+
+| Category | Technologies |
+|---|---|
+| Operating Systems | Windows 11, Linux, Ubuntu Server |
+| Networking | TCP/IP, CCNA & Network+ Concepts, FortiGate Fundamentals |
+| Virtualization | Hyper-V |
+
+## 📚 Currently Exploring | در حال یادگیری و توسعه
+
+- Database Architecture & Optimization
+- Legal Data Engineering
+- AI-powered Legal Information Systems
+- Linux Server Administration
+- RAG-based Applications
+- IT Infrastructure & Automation
+
+---
+
+<div dir="rtl">
+
+## 🎯 هدف من
+
+یادگیری عمیق، حل مسائل پیچیده و تبدیل ایده‌ها به ابزارها و راهکارهای کاربردی.
+
+</div>
+
+## 🤝 Let's Connect
+
+I'm always interested in technology, practical projects, and exchanging ideas about IT infrastructure, data, and LegalTech.
+
+---
+
+*Building practical solutions through technology, data, and problem-solving.*
+
+Email : Night.secret007@gmail.com
+
